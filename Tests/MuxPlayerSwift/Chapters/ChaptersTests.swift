@@ -767,6 +767,12 @@ struct AssetChapterTests {
         #expect(chapters.map(\.title) == ["コールドオープン", "La preparación", "Acción creciente", "El giro", "Clímax", nil])
     }
 
+    @Test func `title items follow the preferred language order`() async throws {
+        let chapters = try await AssetChapter.load(from: makeAsset(), preferredLanguages: ["ja", "es"])
+
+        #expect(chapters.map { $0.titleItems.map(\.extendedLanguageTag) } == [["ja", "es"], ["es"], ["es"], ["es"], ["es"], []])
+    }
+
     @Test func `images carry category, size and resolved URL`() async throws {
         let chapters = try await AssetChapter.load(from: makeAsset(), preferredLanguages: ["en"])
         let images = try #require(chapters.first).images

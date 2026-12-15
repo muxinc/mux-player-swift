@@ -178,7 +178,7 @@ extension AssetChapter {
             let chapter = AssetChapter(
                 metadataGroup: group,
                 title: title,
-                titleItems: titleItems,
+                titleItems: filteredSortedTitleItems,
                 images: images)
             chapters.append(chapter)
         }
