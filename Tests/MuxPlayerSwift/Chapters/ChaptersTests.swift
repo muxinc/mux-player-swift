@@ -689,7 +689,7 @@ let chaptersJSON = """
 """
 
 final class LocalHLSResourceLoaderDelegate: NSObject, AVAssetResourceLoaderDelegate {
-    let queue = DispatchSerialQueue(label: "test resource loader", target: .global(qos: .userInitiated))
+    let queue = DispatchQueue(label: "test resource loader", target: .global(qos: .userInitiated))
     let scheme = "testcustom1234" // TODO: make unique?
 
     func resourceLoader(_ resourceLoader: AVAssetResourceLoader, shouldWaitForLoadingOfRequestedResource loadingRequest: AVAssetResourceLoadingRequest) -> Bool {
@@ -711,7 +711,9 @@ final class LocalHLSResourceLoaderDelegate: NSObject, AVAssetResourceLoaderDeleg
         if let contentInformationRequest = loadingRequest.contentInformationRequest {
             contentInformationRequest.contentLength = numericCast(contentData.count)
             contentInformationRequest.isByteRangeAccessSupported = false
-            contentInformationRequest.isEntireLengthAvailableOnDemand = true
+            if #available(iOS 16.0, *) {
+                contentInformationRequest.isEntireLengthAvailableOnDemand = true
+            }
         }
 
         if let dataRequest = loadingRequest.dataRequest {
