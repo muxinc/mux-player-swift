@@ -148,4 +148,18 @@ final class MuxPlayerSwiftExampleUITests: XCTestCase {
             application: application
         )
     }
+
+    func testChapters() throws {
+        let application = XCUIApplication()
+
+        try launchAndWaitUntilInForeground(
+            application: application
+        )
+
+        try tapCell(
+            cellIdentifier: "ChaptersRow",
+            waitFor: "ChapterRow0",
+            application: application
+        )
+    }
 }

@@ -23,6 +23,7 @@
 		35F3746D2F7F256800289195 /* ExampleAsset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35F3746C2F7F256800289195 /* ExampleAsset.swift */; };
 		35F374712F7F258F00289195 /* ExampleOfflineDownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35F374702F7F258F00289195 /* ExampleOfflineDownloadManager.swift */; };
 		35F374772F7F25C500289195 /* OfflineAccessExampleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35F374762F7F25C500289195 /* OfflineAccessExampleView.swift */; };
+		35C4A5022F9A000100C4A584 /* ChaptersExampleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35C4A5012F9A000100C4A584 /* ChaptersExampleView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -63,6 +64,7 @@
 		35F3746C2F7F256800289195 /* ExampleAsset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExampleAsset.swift; sourceTree = "<group>"; };
 		35F374702F7F258F00289195 /* ExampleOfflineDownloadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExampleOfflineDownloadManager.swift; sourceTree = "<group>"; };
 		35F374762F7F25C500289195 /* OfflineAccessExampleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineAccessExampleView.swift; sourceTree = "<group>"; };
+		35C4A5012F9A000100C4A584 /* ChaptersExampleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChaptersExampleView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -124,6 +126,7 @@
 				19F6A1CD2C2F23EC00EE408A /* DRMPlayer.swift */,
 				1966C52F2BEB4740005486D5 /* ProcessInfo+EnvironmentVariables.swift */,
 				35F3746B2F7F255D00289195 /* Offline */,
+				35C4A5032F9A000100C4A584 /* Chapters */,
 				193228C32ACF6AC800966FE1 /* Assets.xcassets */,
 				193228C82ACF6AC800966FE1 /* Info.plist */,
 			);
@@ -155,6 +158,14 @@
 				35F374762F7F25C500289195 /* OfflineAccessExampleView.swift */,
 			);
 			path = Offline;
+			sourceTree = "<group>";
+		};
+		35C4A5032F9A000100C4A584 /* Chapters */ = {
+			isa = PBXGroup;
+			children = (
+				35C4A5012F9A000100C4A584 /* ChaptersExampleView.swift */,
+			);
+			path = Chapters;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -293,6 +304,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				35F374772F7F25C500289195 /* OfflineAccessExampleView.swift in Sources */,
+				35C4A5022F9A000100C4A584 /* ChaptersExampleView.swift in Sources */,
 				1966C5302BEB4740005486D5 /* ProcessInfo+EnvironmentVariables.swift in Sources */,
 				35F374712F7F258F00289195 /* ExampleOfflineDownloadManager.swift in Sources */,
 				35F3746D2F7F256800289195 /* ExampleAsset.swift in Sources */,
