@@ -68,6 +68,16 @@ struct RootContentView: View {
                     )
                 }
                 .accessibilityIdentifier("OfflineAccessRow")
+
+                NavigationLink {
+                    ChaptersExampleView()
+                } label: {
+                    ExampleRow(
+                        title: "Chapters Example",
+                        subtitle: "Using AssetChapter"
+                    )
+                }
+                .accessibilityIdentifier("ChaptersRow")
             }
             .navigationTitle("Mux Player Swift")
         }
